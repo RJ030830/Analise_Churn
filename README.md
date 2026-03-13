@@ -123,7 +123,7 @@ Analise_Churn/
 **Renato Junior**
 Analista de Dados Júnior
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?logo=linkedin&logoColor=white)](www.linkedin.com/in/renato-junior-data-analyst)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-junior-data-analyst/)
 [![GitHub](https://img.shields.io/badge/GitHub-RJ030830-181717?logo=github&logoColor=white)](https://github.com/RJ030830)
 
 ---

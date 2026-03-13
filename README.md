@@ -5,6 +5,10 @@
 🔗 **[Acessar Relatório Interativo](https://rj030830.github.io/Analise_Churn/churn_report.html)**
 
 ---
+# Acesso aos Dados utilizados na Análise
+**[Bank Customer Churn Prediction](https://www.kaggle.com/code/nasirislamsujan/bank-customer-churn-prediction)**
+
+---
 
 ## 🎯 Contexto de Negócio
 

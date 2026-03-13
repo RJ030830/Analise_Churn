@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Importa o caminho até o dataset (disponível no Kaggle.com)
-df = pd.read_csv(r"\Users\renat\Downloads\archive (2)\Bank Customer Churn Prediction.csv")
+df = pd.read_csv(Bank Customer Churn Prediction.csv")
 print(df.head())
 
 # Churn x Faixa de Idade
@@ -171,3 +171,4 @@ for i, v in enumerate(taxas):
 
 plt.tight_layout()
 plt.show()
+
